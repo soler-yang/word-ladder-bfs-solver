@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Word Ladder BFS Solver &amp; 5-Language Graph Explorer (v3.0.0)</title>
+  <meta name="description" content="Open-source zero-dependency Breadth-First Search (BFS) Word Ladder solver, Weaver-X (+1/-1 letter) graph explorer, LeetCode #127 wavefront tracer, 5 native dictionaries (EN/ES/DE/FR/PT), and 60 CC0 CVC phonics ladders." />
+  <style>
+    :root { --paper:#f8f5ec; --card:#ffffff; --ink:#182232; --muted:#475569; --gold:#ffd43b; --emerald:#15803d; --accent:#1d4ed8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--paper); color:var(--ink); line-height:1.55; }
+    .wrap { max-width:960px; margin:0 auto; padding:28px 18px 60px; }
+    header { background:#182232; color:#fff; border-radius:20px; padding:24px; border:3px solid #182232; box-shadow:0 6px 0 #cbd5e1; margin-bottom:22px; }
+    header h1 { margin:0 0 8px; font-size:clamp(1.5rem,3vw,2.1rem); line-height:1.2; }
+    header p { margin:0 0 14px; color:#cbd5e1; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { display:inline-block; padding:4px 11px; border-radius:999px; background:#334155; color:#fde047; font-size:12px; font-weight:700; text-decoration:none; }
+    .badge.cta { background:#ffd43b; color:#182232; }
+    .card { background:var(--card); border:2.5px solid var(--ink); border-radius:18px; padding:20px; box-shadow:0 5px 0 var(--ink); margin-bottom:20px; }
+    h2 { margin:0 0 12px; font-size:1.2rem; }
+    .row { display:flex; flex-wrap:wrap; gap:10px; align-items:flex-end; margin-bottom:12px; }
+    label { display:block; font-size:12px; font-weight:700; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+    input, select, button { font:inherit; border:2px solid var(--ink); border-radius:10px; padding:9px 12px; font-weight:700; }
+    input { width:130px; text-transform:uppercase; letter-spacing:0.08em; }
+    button { cursor:pointer; background:#fff; color:var(--ink); }
+    button.primary { background:var(--gold); }
+    button.chip { padding:5px 10px; font-size:12.5px; border-radius:999px; }
+    .chain { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:14px 0; padding:0; list-style:none; }
+    .rung { display:inline-flex; gap:3px; padding:5px 8px; border-radius:10px; background:#f1f5f9; border:2px solid var(--ink); font-weight:800; letter-spacing:0.06em; }
+    .rung .chg { color:#15803d; text-decoration:underline; }
+    .wave { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; background:#0f172a; color:#e2e8f0; padding:12px; border-radius:12px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #e2e8f0; }
+    th { background:#f1f5f9; }
+    footer { text-align:center; font-size:13px; color:var(--muted); margin-top:26px; }
+    footer a { color:var(--accent); font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Word Ladder BFS Solver &amp; 5-Language Graph Explorer</h1>
+      <p>Zero-dependency Breadth-First Search (BFS) shortest-path solver, Weaver-X (+1/-1 letter) graph search, LeetCode #127 wavefront tracer, and 60 CC0 CVC phonics ladders.</p>
+      <div class="badges">
+        <a class="badge cta" href="https://getwordladder.com/word-ladder-solver" rel="noopener">Full 52,068-Word Web Solver →</a>
+        <a class="badge" href="https://getwordladder.com/" rel="noopener">Play Daily Word Ladder</a>
+        <a class="badge" href="https://getwordladder.com/word-ladder-for-kids" rel="noopener">60 Kids CVC Ladders</a>
+        <a class="badge" href="https://github.com/soler-yang/word-ladder-bfs-solver" rel="noopener">GitHub Repo (v3.0.0 · MIT)</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. Live Interactive BFS &amp; Weaver-X Solver (5 Languages)</h2>
+      <div class="row">
+        <div>
+          <label for="lang">Dictionary</label>
+          <select id="lang">
+            <option value="en">English ENABLE2K (3–5L)</option>
+            <option value="weaver-x">English Weaver-X (+1/-1 Letter)</option>
+            <option value="es">Español (1,769 native 4L)</option>
+            <option value="de">Deutsch (1,552 native 4L)</option>
+            <option value="fr">Français (2,265 native 4L)</option>
+            <option value="pt">Português (3,469 native 4L)</option>
+          </select>
+        </div>
+        <div>
+          <label for="start">Start Word</label>
+          <input id="start" value="COLD" maxlength="5" />
+        </div>
+        <div>
+          <label for="target">Target Word</label>
+          <input id="target" value="WARM" maxlength="5" />
+        </div>
+        <button id="solveBtn" class="primary" type="button">Solve Shortest BFS</button>
+      </div>
+      <div class="row" style="gap:6px">
+        <button class="chip" data-mode="en" data-s="COLD" data-t="WARM">COLD → WARM (4)</button>
+        <button class="chip" data-mode="en" data-s="ATOM" data-t="UNAU">ATOM → UNAU (17 · Diameter)</button>
+        <button class="chip" data-mode="weaver-x" data-s="CAT" data-t="BOATS">Weaver-X: CAT → BOATS</button>
+        <button class="chip" data-mode="es" data-s="CASA" data-t="LAGO">ES: CASA → LAGO</button>
+        <button class="chip" data-mode="de" data-s="KALT" data-t="WARM">DE: KALT → WARM</button>
+        <button class="chip" data-mode="fr" data-s="CHAT" data-t="LOUP">FR: CHAT → LOUP</button>
+        <button class="chip" data-mode="pt" data-s="AMOR" data-t="VIDA">PT: AMOR → VIDA</button>
+      </div>
+      <div id="status" style="font-weight:700;margin-top:8px">Loading dictionaries…</div>
+      <ol id="chain" class="chain"></ol>
+      <div id="wave" class="wave" style="display:none"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Open Datasets Included in v3.0.0 (MIT / Public Domain)</h2>
+      <table>
+        <thead><tr><th>File</th><th>Entries</th><th>Use Case</th><th>Interactive Version</th></tr></thead>
+        <tbody>
+          <tr><td><code>data/enable2k-4letter.json</code></td><td>3,920</td><td>Classic 4-letter English ENABLE2K (diameter 17: ATOM → UNAU)</td><td><a href="https://getwordladder.com/">Daily Word Ladder</a></td></tr>
+          <tr><td><code>data/enable2k-3letter.json</code> + <code>5letter.json</code></td><td>978 + 8,672</td><td>3-letter kids CVC, 5-letter ladders, Weaver-X (+1/-1 letter)</td><td><a href="https://getwordladder.com/5-letter-word-ladder">5-Letter Game</a></td></tr>
+          <tr><td><code>data/es-4letter.json</code></td><td>1,769</td><td>Native Spanish 4-letter graph (Hunspell ∩ FrequencyWords)</td><td><a href="https://getwordladder.com/es">Escalera de Palabras</a></td></tr>
+          <tr><td><code>data/de-4letter.json</code></td><td>1,552</td><td>Native German 4-letter graph (Hunspell ∩ FrequencyWords)</td><td><a href="https://getwordladder.com/de">Wortleiter Spiel</a></td></tr>
+          <tr><td><code>data/fr-4letter.json</code></td><td>2,265</td><td>Native French 4-letter graph (Hunspell ∩ FrequencyWords)</td><td><a href="https://getwordladder.com/fr">Échelle de Mots</a></td></tr>
+          <tr><td><code>data/pt-4letter.json</code></td><td>3,469</td><td>Native Portuguese 4-letter graph (Hunspell ∩ FrequencyWords)</td><td><a href="https://getwordladder.com/pt">Escada de Palavras</a></td></tr>
+          <tr><td><code>data/kids-cvc-60.csv</code> / <code>.json</code></td><td>60 puzzles</td><td>CC0 K–2 CVC phonics ladders with kid-friendly rung clues</td><td><a href="https://getwordladder.com/doublets-word-ladder-worksheets">Printable PDF Worksheets</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>3. Sample 60 CC0 Kids CVC Phonics Ladders</h2>
+      <p style="margin:0 0 10px;font-size:13.5px;color:var(--muted)">Full 60-puzzle dataset available in <a href="./data/kids-cvc-60.csv">kids-cvc-60.csv</a> &amp; <a href="./data/kids-cvc-60.json">kids-cvc-60.json</a>, or play interactively with stars and Classroom Fullscreen at <a href="https://getwordladder.com/word-ladder-for-kids">getwordladder.com/word-ladder-for-kids</a>.</p>
+      <table>
+        <thead><tr><th>ID</th><th>Theme</th><th>Ladder</th><th>Rung Clues</th></tr></thead>
+        <tbody id="kidsBody"><tr><td colspan="4">Loading CC0 CVC sample…</td></tr></tbody>
+      </table>
+    </section>
+
+    <footer>
+      Maintained by <strong>rockyyang</strong> · MIT License · Companion web app: <a href="https://getwordladder.com/">GetWordLadder.com</a> (100% Free, 0 Ads, Offline PWA)
+    </footer>
+  </div>
+  <script>
+    const cache = new Map();
+    async function loadList(file) {
+      if (cache.has(file)) return cache.get(file);
+      const data = await fetch('./data/' + file).then(r => r.json());
+      cache.set(file, data);
+      return data;
+    }
+    function bfsSameLen(words, s, t) {
+      const set = new Set(words);
+      if (!set.has(s) || !set.has(t)) return null;
+      const buckets = new Map();
+      for (const w of words) {
+        for (let i = 0; i < w.length; i++) {
+          const p = w.slice(0, i) + '*' + w.slice(i + 1);
+          if (!buckets.has(p)) buckets.set(p, []);
+          buckets.get(p).push(w);
+        }
+      }
+      const parent = new Map([[s, null]]);
+      const depth = new Map([[s, 0]]);
+      const layers = [[s.toUpperCase()]];
+      const q = [s];
+      for (let h = 0; h < q.length; h++) {
+        const cur = q[h];
+        const d = depth.get(cur);
+        if (cur === t) break;
+        for (let i = 0; i < cur.length; i++) {
+          for (const nb of (buckets.get(cur.slice(0, i) + '*' + cur.slice(i + 1)) || [])) {
+            if (parent.has(nb)) continue;
+            parent.set(nb, cur);
+            depth.set(nb, d + 1);
+            if (!layers[d + 1]) layers[d + 1] = [];
+            layers[d + 1].push(nb.toUpperCase());
+            q.push(nb);
+            if (nb === t) {
+              const path = [];
+              for (let x = t; x !== null; x = parent.get(x)) path.push(x.toUpperCase());
+              return { path: path.reverse(), visited: parent.size, layers };
+            }
+          }
+        }
+      }
+      return null;
+    }
+    function bfsWeaverX(w3, w4, w5, s, t) {
+      const sets = new Map([[3, new Set(w3)], [4, new Set(w4)], [5, new Set(w5)]]);
+      if (!sets.get(s.length)?.has(s) || !sets.get(t.length)?.has(t)) return null;
+      const az = 'abcdefghijklmnopqrstuvwxyz';
+      const parent = new Map([[s, null]]);
+      const q = [s];
+      const build = (x) => { const out = []; for (let c = x; c !== null; c = parent.get(c)) out.push(c.toUpperCase()); return out.reverse(); };
+      for (let h = 0; h < q.length && parent.size < 25000; h++) {
+        const cur = q[h], len = cur.length;
+        const push = (cand) => {
+          if (parent.has(cand)) return null;
+          parent.set(cand, cur);
+          if (cand === t) return { path: build(cand), visited: parent.size };
+          q.push(cand);
+          return null;
+        };
+        const sSame = sets.get(len);
+        for (let i = 0; i < len; i++) {
+          const pre = cur.slice(0, i), suf = cur.slice(i + 1);
+          for (let a = 0; a < 26; a++) { const c = pre + az[a] + suf; if (c !== cur && sSame.has(c)) { const r = push(c); if (r) return r; } }
+        }
+        const sShort = sets.get(len - 1);
+        if (sShort) for (let i = 0; i < len; i++) { const c = cur.slice(0, i) + cur.slice(i + 1); if (sShort.has(c)) { const r = push(c); if (r) return r; } }
+        const sLong = sets.get(len + 1);
+        if (sLong) for (let i = 0; i <= len; i++) {
+          const pre = cur.slice(0, i), suf = cur.slice(i);
+          for (let a = 0; a < 26; a++) { const c = pre + az[a] + suf; if (sLong.has(c)) { const r = push(c); if (r) return r; } }
+        }
+      }
+      return null;
+    }
+    async function runSolve() {
+      const mode = document.getElementById('lang').value;
+      const s = document.getElementById('start').value.trim().toLowerCase();
+      const t = document.getElementById('target').value.trim().toLowerCase();
+      const status = document.getElementById('status');
+      const chainEl = document.getElementById('chain');
+      const waveEl = document.getElementById('wave');
+      chainEl.innerHTML = ''; waveEl.style.display = 'none';
+      status.textContent = 'Solving BFS…';
+      let res = null;
+      if (mode === 'weaver-x') {
+        const [w3, w4, w5] = await Promise.all([loadList('enable2k-3letter.json'), loadList('enable2k-4letter.json'), loadList('enable2k-5letter.json')]);
+        res = bfsWeaverX(w3, w4, w5, s, t);
+      } else {
+        if (s.length !== t.length) { status.textContent = 'Start and target must have equal length (or pick Weaver-X mode).'; return; }
+        const file = mode === 'en' ? `enable2k-${s.length}letter.json` : `${mode}-4letter.json`;
+        if (mode !== 'en' && s.length !== 4) { status.textContent = 'Native ES/DE/FR/PT dictionaries contain 4-letter words.'; return; }
+        const list = await loadList(file);
+        res = bfsSameLen(list, s, t);
+      }
+      if (!res) { status.textContent = `No path found between ${s.toUpperCase()} and ${t.toUpperCase()} in this dictionary.`; return; }
+      status.textContent = `Shortest path: ${res.path.length - 1} moves (${res.visited.toLocaleString()} BFS states explored)`;
+      res.path.forEach((w, idx) => {
+        const prev = res.path[idx - 1];
+        const li = document.createElement('li');
+        li.className = 'rung';
+        li.innerHTML = [...w].map((ch, p) => (prev && prev.length === w.length && prev[p] !== ch ? `<span class="chg">${ch}</span>` : ch)).join('');
+        chainEl.appendChild(li);
+      });
+      if (res.layers) {
+        waveEl.style.display = 'block';
+        waveEl.textContent = 'LeetCode #127 BFS Wavefront:\n' + res.layers.map((l, d) => `d=${d} (${l.length} nodes): ${l.slice(0, 8).join(', ')}${l.length > 8 ? ` (+${l.length - 8})` : ''}`).join('\n');
+      }
+    }
+    document.getElementById('solveBtn').addEventListener('click', runSolve);
+    document.querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', () => {
+      document.getElementById('lang').value = btn.dataset.mode;
+      document.getElementById('start').value = btn.dataset.s;
+      document.getElementById('target').value = btn.dataset.t;
+      runSolve();
+    }));
+    runSolve();
+    loadList('kids-cvc-60.json').then(rows => {
+      document.getElementById('kidsBody').innerHTML = rows.slice(0, 12).map(r =>
+        `<tr><td><code>${r.id}</code></td><td>${r.theme}</td><td><strong>${r.route.map(w => w.toUpperCase()).join(' → ')}</strong></td><td>${r.clues.join(' · ')}</td></tr>`
+      ).join('');
+    });
+  </script>
+</body>
+</html>

@@ -1,11 +1,14 @@
 {
   "name": "word-ladder-bfs-solver",
-  "version": "2.0.0",
-  "description": "Zero-dependency ENABLE2K Word Ladder Breadth-First Search (BFS) shortest-path, exact-step DFS, and wavefront trace CLI.",
+  "version": "3.0.0",
+  "description": "Zero-dependency 5-language (EN/ES/DE/FR/PT) Word Ladder BFS shortest-path, Weaver-X (+1/-1 letter), exact-step DFS, LeetCode #127 wavefront tracer, and 60 CC0 CVC kids phonics ladders dataset.",
   "type": "module",
   "main": "./src/solver.mjs",
   "bin": {
     "solve-ladder": "./bin/solve-ladder.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
   },
   "license": "MIT",
   "homepage": "https://getwordladder.com/word-ladder-solver"

@@ -1,0 +1,908 @@
+[
+  {
+    "id": "cvc-01",
+    "theme": "Animals",
+    "route": [
+      "cat",
+      "cot",
+      "dot",
+      "dog"
+    ],
+    "clues": [
+      "Small folding camp bed",
+      "Tiny round spot",
+      "Barking furry pet"
+    ]
+  },
+  {
+    "id": "cvc-02",
+    "theme": "Animals",
+    "route": [
+      "pig",
+      "big",
+      "bag",
+      "tag"
+    ],
+    "clues": [
+      "Large in size",
+      "Paper or cloth sack",
+      "Label or playground game"
+    ]
+  },
+  {
+    "id": "cvc-03",
+    "theme": "Nature",
+    "route": [
+      "sun",
+      "bun",
+      "bug",
+      "rug"
+    ],
+    "clues": [
+      "Round bread roll",
+      "Small crawling insect",
+      "Soft floor mat"
+    ]
+  },
+  {
+    "id": "cvc-04",
+    "theme": "Home",
+    "route": [
+      "hat",
+      "hot",
+      "hop",
+      "mop"
+    ],
+    "clues": [
+      "Warm like summer",
+      "Jump on one foot",
+      "Tool to clean the floor"
+    ]
+  },
+  {
+    "id": "cvc-05",
+    "theme": "Animals",
+    "route": [
+      "pen",
+      "hen",
+      "ten",
+      "tin"
+    ],
+    "clues": [
+      "Farm bird that lays eggs",
+      "Number after nine",
+      "Shiny metal can"
+    ]
+  },
+  {
+    "id": "cvc-06",
+    "theme": "Home",
+    "route": [
+      "bed",
+      "red",
+      "rod",
+      "pod"
+    ],
+    "clues": [
+      "Color of a ripe apple",
+      "Straight fishing pole",
+      "Green shell holding peas"
+    ]
+  },
+  {
+    "id": "cvc-07",
+    "theme": "Animals",
+    "route": [
+      "cup",
+      "pup",
+      "pop",
+      "top"
+    ],
+    "clues": [
+      "Young baby dog",
+      "Burst like a bubble",
+      "Spinning toy or highest spot"
+    ]
+  },
+  {
+    "id": "cvc-08",
+    "theme": "Animals",
+    "route": [
+      "fox",
+      "box",
+      "boy",
+      "toy"
+    ],
+    "clues": [
+      "Cardboard carton",
+      "Young male child",
+      "Something fun to play with"
+    ]
+  },
+  {
+    "id": "cvc-09",
+    "theme": "Home",
+    "route": [
+      "fin",
+      "pin",
+      "pan",
+      "man"
+    ],
+    "clues": [
+      "Sharp sewing fastener",
+      "Flat metal skillet",
+      "Grown-up father or uncle"
+    ]
+  },
+  {
+    "id": "cvc-10",
+    "theme": "Food & Play",
+    "route": [
+      "lip",
+      "sip",
+      "sap",
+      "cap"
+    ],
+    "clues": [
+      "Take a small drink",
+      "Sticky tree juice",
+      "Baseball hat or bottle lid"
+    ]
+  },
+  {
+    "id": "cvc-11",
+    "theme": "Animals",
+    "route": [
+      "wet",
+      "pet",
+      "pot",
+      "cot"
+    ],
+    "clues": [
+      "Tame family animal",
+      "Deep cooking pan",
+      "Small folding camp bed"
+    ]
+  },
+  {
+    "id": "cvc-12",
+    "theme": "Animals",
+    "route": [
+      "bug",
+      "bag",
+      "bat",
+      "cat"
+    ],
+    "clues": [
+      "School tote or sack",
+      "Wooden baseball stick",
+      "Purring whiskered pet"
+    ]
+  },
+  {
+    "id": "cvc-13",
+    "theme": "Action",
+    "route": [
+      "sad",
+      "mad",
+      "man",
+      "fan"
+    ],
+    "clues": [
+      "Angry or upset",
+      "Grown adult male",
+      "Blows cool air in summer"
+    ]
+  },
+  {
+    "id": "cvc-14",
+    "theme": "Action",
+    "route": [
+      "sit",
+      "pit",
+      "pat",
+      "hat"
+    ],
+    "clues": [
+      "Peach stone or hole",
+      "Gentle tap with hand",
+      "Warm cover for your head"
+    ]
+  },
+  {
+    "id": "cvc-15",
+    "theme": "Nature",
+    "route": [
+      "log",
+      "fog",
+      "fig",
+      "pig"
+    ],
+    "clues": [
+      "Low misty cloud",
+      "Sweet purple fruit",
+      "Pink farm animal"
+    ]
+  },
+  {
+    "id": "cvc-16",
+    "theme": "Home",
+    "route": [
+      "map",
+      "cap",
+      "cop",
+      "top"
+    ],
+    "clues": [
+      "Baseball head wear",
+      "Police officer",
+      "Highest part of a hill"
+    ]
+  },
+  {
+    "id": "cvc-17",
+    "theme": "Food & Play",
+    "route": [
+      "net",
+      "jet",
+      "jot",
+      "pot"
+    ],
+    "clues": [
+      "Fast airplane",
+      "Write a quick note",
+      "Soup pan on the stove"
+    ]
+  },
+  {
+    "id": "cvc-18",
+    "theme": "Animals",
+    "route": [
+      "cub",
+      "cab",
+      "cat",
+      "car"
+    ],
+    "clues": [
+      "Yellow city taxi",
+      "Purring house pet",
+      "Four-wheeled road vehicle"
+    ]
+  },
+  {
+    "id": "cvc-19",
+    "theme": "Action",
+    "route": [
+      "run",
+      "bun",
+      "bin",
+      "win"
+    ],
+    "clues": [
+      "Soft bread roll",
+      "Storage container",
+      "Finish in first place"
+    ]
+  },
+  {
+    "id": "cvc-20",
+    "theme": "Action",
+    "route": [
+      "leg",
+      "beg",
+      "bag",
+      "tag"
+    ],
+    "clues": [
+      "Ask politely for a treat",
+      "Grocery sack",
+      "Chasing game at recess"
+    ]
+  },
+  {
+    "id": "cvc-21",
+    "theme": "Food & Play",
+    "route": [
+      "hot",
+      "hit",
+      "hat",
+      "bat"
+    ],
+    "clues": [
+      "Strike the ball",
+      "Winter cap for your head",
+      "Night-flying winged mammal"
+    ]
+  },
+  {
+    "id": "cvc-22",
+    "theme": "Nature",
+    "route": [
+      "mud",
+      "mad",
+      "man",
+      "pan"
+    ],
+    "clues": [
+      "Cross or angry",
+      "Adult person",
+      "Metal frying dish"
+    ]
+  },
+  {
+    "id": "cvc-23",
+    "theme": "Animals",
+    "route": [
+      "van",
+      "can",
+      "cat",
+      "cot",
+      "cow"
+    ],
+    "clues": [
+      "Tin soup container",
+      "Whiskered pet",
+      "Folding camp bed",
+      "Farm animal that gives milk"
+    ]
+  },
+  {
+    "id": "cvc-24",
+    "theme": "Animals",
+    "route": [
+      "pig",
+      "big",
+      "bag",
+      "sag",
+      "say",
+      "sty"
+    ],
+    "clues": [
+      "Opposite of small",
+      "Paper sack",
+      "Droop downward",
+      "Speak aloud",
+      "Pen where pigs live"
+    ]
+  },
+  {
+    "id": "cvc-25",
+    "theme": "Animals",
+    "route": [
+      "bat",
+      "cat",
+      "rat",
+      "ram"
+    ],
+    "clues": [
+      "Purring pet",
+      "Long-tailed rodent",
+      "Male sheep with curved horns"
+    ]
+  },
+  {
+    "id": "cvc-26",
+    "theme": "Animals",
+    "route": [
+      "dog",
+      "log",
+      "fog",
+      "bog"
+    ],
+    "clues": [
+      "Fallen tree trunk",
+      "Thick low mist",
+      "Wet muddy marsh"
+    ]
+  },
+  {
+    "id": "cvc-27",
+    "theme": "Nature",
+    "route": [
+      "sky",
+      "shy",
+      "she",
+      "see"
+    ],
+    "clues": [
+      "Quiet around strangers",
+      "Word for a girl or woman",
+      "Look with your eyes"
+    ]
+  },
+  {
+    "id": "cvc-28",
+    "theme": "Food & Play",
+    "route": [
+      "jam",
+      "ham",
+      "hat",
+      "mat"
+    ],
+    "clues": [
+      "Sliced pink sandwich meat",
+      "Cap on your head",
+      "Flat doormat at the entrance"
+    ]
+  },
+  {
+    "id": "cvc-29",
+    "theme": "Home",
+    "route": [
+      "rug",
+      "mug",
+      "hug",
+      "jug"
+    ],
+    "clues": [
+      "Cup for hot cocoa",
+      "Warm squeeze with both arms",
+      "Pitcher for milk or juice"
+    ]
+  },
+  {
+    "id": "cvc-30",
+    "theme": "Action",
+    "route": [
+      "dig",
+      "big",
+      "wig",
+      "win"
+    ],
+    "clues": [
+      "Very large",
+      "Pretend hair piece",
+      "Be the champion"
+    ]
+  },
+  {
+    "id": "cvc-31",
+    "theme": "Nature",
+    "route": [
+      "web",
+      "wet",
+      "net",
+      "nut"
+    ],
+    "clues": [
+      "Soaked with rain",
+      "Mesh for catching butterflies",
+      "Acorn or walnut snack"
+    ]
+  },
+  {
+    "id": "cvc-32",
+    "theme": "Animals",
+    "route": [
+      "ant",
+      "art",
+      "arm",
+      "aim"
+    ],
+    "clues": [
+      "Drawing and painting class",
+      "Limb between shoulder and hand",
+      "Point carefully at a target"
+    ]
+  },
+  {
+    "id": "cvc-33",
+    "theme": "Animals",
+    "route": [
+      "bee",
+      "bet",
+      "bat",
+      "cat"
+    ],
+    "clues": [
+      "Friendly guess or wager",
+      "Night-flying winged animal",
+      "Purring whiskered pet"
+    ]
+  },
+  {
+    "id": "cvc-34",
+    "theme": "Nature",
+    "route": [
+      "sea",
+      "see",
+      "bee",
+      "bed"
+    ],
+    "clues": [
+      "Look with your eyes",
+      "Yellow striped honey insect",
+      "Cozy place to sleep at night"
+    ]
+  },
+  {
+    "id": "cvc-35",
+    "theme": "Home",
+    "route": [
+      "tub",
+      "cub",
+      "cup",
+      "cap"
+    ],
+    "clues": [
+      "Baby bear or lion",
+      "Small mug for juice",
+      "Hat with a front brim"
+    ]
+  },
+  {
+    "id": "cvc-36",
+    "theme": "Food & Play",
+    "route": [
+      "pie",
+      "pig",
+      "pin",
+      "pan"
+    ],
+    "clues": [
+      "Pink oinking farm animal",
+      "Sharp needle for sewing",
+      "Skillet for making pancakes"
+    ]
+  },
+  {
+    "id": "cvc-37",
+    "theme": "Action",
+    "route": [
+      "hop",
+      "mop",
+      "map",
+      "nap"
+    ],
+    "clues": [
+      "Swab for washing floors",
+      "Picture showing roads and rivers",
+      "Short afternoon sleep"
+    ]
+  },
+  {
+    "id": "cvc-38",
+    "theme": "Nature",
+    "route": [
+      "day",
+      "hay",
+      "hat",
+      "hot"
+    ],
+    "clues": [
+      "Dried grass for horses",
+      "Warm knit beanie",
+      "Very warm like the desert"
+    ]
+  },
+  {
+    "id": "cvc-39",
+    "theme": "Animals",
+    "route": [
+      "owl",
+      "oil",
+      "ail",
+      "air"
+    ],
+    "clues": [
+      "Cooking liquid for frying",
+      "Feel a little sick",
+      "Breeze we breathe every day"
+    ]
+  },
+  {
+    "id": "cvc-40",
+    "theme": "Home",
+    "route": [
+      "box",
+      "fox",
+      "for",
+      "fur"
+    ],
+    "clues": [
+      "Clever orange woodland animal",
+      "Word meaning meant to go to",
+      "Soft warm coat on a kitten"
+    ]
+  },
+  {
+    "id": "cvc-41",
+    "theme": "Food & Play",
+    "route": [
+      "gum",
+      "hum",
+      "hut",
+      "nut"
+    ],
+    "clues": [
+      "Sing a tune with closed lips",
+      "Small cozy wooden cabin",
+      "Crunchy squirrel treat"
+    ]
+  },
+  {
+    "id": "cvc-42",
+    "theme": "Action",
+    "route": [
+      "jog",
+      "log",
+      "leg",
+      "peg"
+    ],
+    "clues": [
+      "Round wooden tree trunk",
+      "Body part used for kicking",
+      "Hook for hanging a coat"
+    ]
+  },
+  {
+    "id": "cvc-43",
+    "theme": "Home",
+    "route": [
+      "key",
+      "keg",
+      "leg",
+      "log"
+    ],
+    "clues": [
+      "Wooden barrel",
+      "Limb attached to your foot",
+      "Heavy piece of firewood"
+    ]
+  },
+  {
+    "id": "cvc-44",
+    "theme": "Nature",
+    "route": [
+      "dew",
+      "new",
+      "now",
+      "cow"
+    ],
+    "clues": [
+      "Brand fresh, never used",
+      "At this very moment",
+      "Black-and-white farm mooer"
+    ]
+  },
+  {
+    "id": "cvc-45",
+    "theme": "Food & Play",
+    "route": [
+      "pea",
+      "pet",
+      "pot",
+      "hot"
+    ],
+    "clues": [
+      "Friendly dog or hamster",
+      "Big kettle for soup",
+      "Steaming warm"
+    ]
+  },
+  {
+    "id": "cvc-46",
+    "theme": "Animals",
+    "route": [
+      "yak",
+      "yam",
+      "jam",
+      "jar"
+    ],
+    "clues": [
+      "Sweet orange root vegetable",
+      "Fruit spread on toast",
+      "Glass container with a lid"
+    ]
+  },
+  {
+    "id": "cvc-47",
+    "theme": "Action",
+    "route": [
+      "zip",
+      "tip",
+      "top",
+      "tap"
+    ],
+    "clues": [
+      "Pointed end of a pencil",
+      "Highest peak or spinning toy",
+      "Lightly knock or turn a faucet"
+    ]
+  },
+  {
+    "id": "cvc-48",
+    "theme": "Home",
+    "route": [
+      "lid",
+      "kid",
+      "kit",
+      "bit"
+    ],
+    "clues": [
+      "Young child or baby goat",
+      "Box of craft tools",
+      "Small tiny piece"
+    ]
+  },
+  {
+    "id": "cvc-49",
+    "theme": "Nature",
+    "route": [
+      "ice",
+      "ace",
+      "age",
+      "ape"
+    ],
+    "clues": [
+      "Top playing card or star pilot",
+      "How many years old you are",
+      "Large primate like a gorilla"
+    ]
+  },
+  {
+    "id": "cvc-50",
+    "theme": "Food & Play",
+    "route": [
+      "bun",
+      "fun",
+      "fan",
+      "can"
+    ],
+    "clues": [
+      "Joyful and playful time",
+      "Breeze maker in summer",
+      "Tin cylinder holding beans"
+    ]
+  },
+  {
+    "id": "cvc-51",
+    "theme": "Action",
+    "route": [
+      "nod",
+      "rod",
+      "red",
+      "bed"
+    ],
+    "clues": [
+      "Long fishing pole",
+      "Color of a fire truck",
+      "Cozy place to sleep at night"
+    ]
+  },
+  {
+    "id": "cvc-52",
+    "theme": "Animals",
+    "route": [
+      "cod",
+      "cot",
+      "cat",
+      "rat"
+    ],
+    "clues": [
+      "Small camping bed",
+      "Pet that chases yarn",
+      "Whiskered gray rodent"
+    ]
+  },
+  {
+    "id": "cvc-53",
+    "theme": "Home",
+    "route": [
+      "mat",
+      "rat",
+      "rag",
+      "bag"
+    ],
+    "clues": [
+      "Small whiskered rodent",
+      "Cloth for dusting shelves",
+      "Backpack or paper sack"
+    ]
+  },
+  {
+    "id": "cvc-54",
+    "theme": "Nature",
+    "route": [
+      "oak",
+      "oat",
+      "cat",
+      "hat"
+    ],
+    "clues": [
+      "Grain used in oatmeal",
+      "Pet that says meow",
+      "Sun visor or knit cap"
+    ]
+  },
+  {
+    "id": "cvc-55",
+    "theme": "Food & Play",
+    "route": [
+      "egg",
+      "ego",
+      "ago",
+      "age"
+    ],
+    "clues": [
+      "Sense of pride in yourself",
+      "In the past, long before now",
+      "Number of birthdays you had"
+    ]
+  },
+  {
+    "id": "cvc-56",
+    "theme": "Action",
+    "route": [
+      "cut",
+      "cat",
+      "cap",
+      "lap"
+    ],
+    "clues": [
+      "Furry pet that purrs",
+      "Lid or baseball hat",
+      "Once around the running track"
+    ]
+  },
+  {
+    "id": "cvc-57",
+    "theme": "Home",
+    "route": [
+      "fan",
+      "van",
+      "man",
+      "map"
+    ],
+    "clues": [
+      "Big family minivan",
+      "Grown-up person",
+      "Chart of streets and parks"
+    ]
+  },
+  {
+    "id": "cvc-58",
+    "theme": "Animals",
+    "route": [
+      "ram",
+      "ham",
+      "hat",
+      "bat"
+    ],
+    "clues": [
+      "Sandwich meat from pork",
+      "Warm cap for snow days",
+      "Winged creature of the night"
+    ]
+  },
+  {
+    "id": "cvc-59",
+    "theme": "Nature",
+    "route": [
+      "bay",
+      "day",
+      "dad",
+      "sad"
+    ],
+    "clues": [
+      "Sunny daytime hours",
+      "Another word for father",
+      "Feeling down or tearful"
+    ]
+  },
+  {
+    "id": "cvc-60",
+    "theme": "Action",
+    "route": [
+      "win",
+      "wig",
+      "pig",
+      "dig"
+    ],
+    "clues": [
+      "Costume hair",
+      "Mud-loving pink farm animal",
+      "Scoop dirt with a shovel"
+    ]
+  }
+]
